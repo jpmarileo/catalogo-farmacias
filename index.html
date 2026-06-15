@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Farmacia</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f5f7fa;
+      color: #333;
+    }
+    header {
+      background-color: #005b96;
+      color: #fff;
+      padding: 20px 16px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+    main {
+      max-width: 1100px;
+      margin: 24px auto;
+      padding: 0 16px 32px;
+    }
+    .search-bar {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+    .search-bar input,
+    .search-bar select {
+      flex: 1;
+      min-width: 220px;
+      padding: 12px 14px;
+      border: 1px solid #cfd8e6;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+    .catalog-grid {
+      display: grid;
+      gap: 18px;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+    .product-card {
+      background-color: #fff;
+      border: 1px solid #e1e7ef;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .product-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .product-card .info {
+      padding: 16px;
+      flex: 1;
+    }
+    .product-card h2 {
+      margin: 0 0 10px;
+      font-size: 1.1rem;
+    }
+    .product-card p {
+      margin: 0 0 12px;
+      line-height: 1.5;
+      color: #5a6470;
+    }
+    .product-card .price {
+      font-weight: bold;
+      color: #026d8e;
+      margin-bottom: 12px;
+    }
+    .product-card button {
+      margin: 0 16px 16px;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background-color: #005b96;
+      color: #fff;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background-color 0.2s ease;
+    }
+    .product-card button:hover {
+      background-color: #004374;
+    }
+    footer {
+      text-align: center;
+      padding: 18px 16px;
+      color: #667085;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Catálogo de Farmacia</h1>
+    <p>Encuentra tus medicamentos y productos de salud más importantes.</p>
+  </header>
+
+  <main>
+    <section class="search-bar">
+      <input type="search" placeholder="Buscar por producto, marca o categoría" aria-label="Buscar productos">
+      <select aria-label="Filtrar por categoría">
+        <option value="">Todas las categorías</option>
+        <option value="analgesicos">Analgesicos</option>
+        <option value="vitaminas">Vitaminas</option>
+        <option value="cuidado-personal">Cuidado personal</option>
+        <option value="dermatologia">Dermatología</option>
+      </select>
+    </section>
+
+    <section class="catalog-grid">
+      <article class="product-card">
+        <img src="https://via.placeholder.com/400x180?text=Analgésico" alt="Analgésico en caja">
+        <div class="info">
+          <h2>Paracetamol 500 mg</h2>
+          <p>Alivio rápido para dolor de cabeza, fiebre y malestar general. Presentación de 20 tabletas.</p>
+          <div class="price">$5.99</div>
+        </div>
+        <button>Agregar al carrito</button>
+      </article>
+
+      <article class="product-card">
+        <img src="https://via.placeholder.com/400x180?text=Vitamina+C" alt="Vitamina C en frasco">
+        <div class="info">
+          <h2>Vitamina C 1000 mg</h2>
+          <p>Refuerza el sistema inmune y ayuda a reducir el cansancio. 30 comprimidos efervescentes.</p>
+          <div class="price">$8.50</div>
+        </div>
+        <button>Agregar al carrito</button>
+      </article>
+
+      <article class="product-card">
+        <img src="https://via.placeholder.com/400x180?text=Protector+Solar" alt="Protector solar en tubo">
+        <div class="info">
+          <h2>Protector Solar SPF 50</h2>
+          <p>Protección de amplio espectro para piel sensible. Textura ligera y de rápida absorción.</p>
+          <div class="price">$12.99</div>
+        </div>
+        <button>Agregar al carrito</button>
+      </article>
+
+      <article class="product-card">
+        <img src="https://via.placeholder.com/400x180?text=Crema+Dermatologica" alt="Crema dermatológica en envase">
+        <div class="info">
+          <h2>Crema Dermatológica Calmante</h2>
+          <p>Alivia irritaciones y resequedad. Ideal para piel seca y sensibles. 50 g.</p>
+          <div class="price">$14.80</div>
+        </div>
+        <button>Agregar al carrito</button>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>Catálogo de farmacia básico para mostrar productos, precios y descripciones.</p>
+  </footer>
+</body>
+</html>
